@@ -1,0 +1,7 @@
+modelo,RMSE,MAE,R2,% top capturadas (10% mejor),Entrenamiento (s),Predicción (s),R² CV (media ± desv.)
+Regresión lineal (114 géneros),13.297,9.932,0.466,51.992,0.987,0.021,0.447 ± 0.024
+Gradient Boosting (114 géneros),12.673,9.146,0.515,51.363,17.873,0.747,—
+Random Forest + PCA,12.602,8.928,0.521,55.975,23.73,0.232,0.498 ± 0.026
+Voting (RF + GB) + PCA,12.557,8.912,0.524,57.233,32.71,0.588,—
+Stacking (RF + GB) + PCA,12.568,8.974,0.523,57.023,108.378,0.875,—
+Gradient Boosting + PCA (optimizado),12.552,8.953,0.524,55.975,14.695,1.025,0.495 ± 0.026

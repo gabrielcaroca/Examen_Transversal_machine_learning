@@ -1,4 +1,4 @@
 modelo,RMSE,MAE,R2
-Baseline (media),20.813,17.484,0.0
-Regresión lineal,17.218,12.317,0.315
-Gradient Boosting,16.844,11.847,0.345
+Baseline (media),18.21,15.321,-0.001
+Regresión lineal,13.297,9.932,0.466
+Gradient Boosting,12.673,9.146,0.515
